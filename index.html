@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>QT online web</title>
+
+    <!-- 1. Áp dụng theme sớm để tránh nháy trắng khi nhảy file -->
+    <script>
+        (function () {
+            try {
+                var saved = localStorage.getItem("qt_theme");
+                var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+                var theme = (saved === "dark" || saved === "light") ? saved : (prefersDark ? "dark" : "light");
+                document.documentElement.setAttribute("data-theme", theme);
+            } catch (e) {}
+        })();
+    </script>
+
+    <style>
+        :root {
+            --bg-page: #f0f2f5;
+            --bg-card: #ffffff;
+            --text-primary: #000000;
+            --text-heading: #2457a7;
+            --text-muted: #888888;
+            --btn-bg: #2457a7;
+            --btn-hover: #194580;
+            --btn-text: #ffffff;
+            --card-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            --btn-shadow: 0 4px 8px rgba(36, 87, 167, 0.2);
+            --switch-bg: #ffffff;
+            --switch-border: rgba(36, 87, 167, 0.18);
+            --switch-text: #2457a7;
+            --track-off: #cbd5e1;
+            --track-on: #2457a7;
+            --thumb-bg: #ffffff;
+        }
+
+        html[data-theme="dark"] {
+            --bg-page: #0f172a;
+            --bg-card: #1e293b;
+            --text-primary: #e2e8f0;
+            --text-heading: #60a5fa;
+            --text-muted: #94a3b8;
+            --btn-bg: #2457a7;
+            --btn-hover: #3b82f6;
+            --btn-text: #ffffff;
+            --card-shadow: 0 4px 16px rgba(0, 0, 0, 0.45);
+            --btn-shadow: 0 4px 10px rgba(36, 87, 167, 0.35);
+            --switch-bg: #1e293b;
+            --switch-border: rgba(96, 165, 250, 0.35);
+            --switch-text: #e2e8f0;
+            --track-off: #475569;
+            --track-on: #60a5fa;
+            --thumb-bg: #ffffff;
+        }
+
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: var(--bg-page);
+            color: var(--text-primary);
+            margin: 0;
+            min-height: 100vh;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            padding: 20px;
+            transition: background-color 0.2s ease, color 0.2s ease;
+        }
+
+        /* 2. Switch chế độ tối ở góc trên bên phải */
+        .theme-switch {
+            position: fixed;
+            top: 16px;
+            right: 16px;
+            z-index: 100;
+
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+
+            padding: 8px 14px;
+            background-color: var(--switch-bg);
+            color: var(--switch-text);
+            border: 1px solid var(--switch-border);
+            border-radius: 999px;
+            box-shadow: var(--card-shadow);
+
+            font-family: Arial, sans-serif;
+            font-size: 13px;
+            font-weight: bold;
+            cursor: pointer;
+
+            transition:
+                background-color 0.2s ease,
+                color 0.2s ease,
+                border-color 0.2s ease,
+                transform 0.2s ease;
+        }
+
+        .theme-switch:hover {
+            transform: translateY(-1px);
+        }
+
+        .theme-switch:active {
+            transform: translateY(0);
+        }
+
+        .theme-switch-track {
+            position: relative;
+            width: 38px;
+            height: 22px;
+            border-radius: 999px;
+            background-color: var(--track-off);
+            transition: background-color 0.2s ease;
+            flex-shrink: 0;
+        }
+
+        .theme-switch-thumb {
+            position: absolute;
+            top: 3px;
+            left: 3px;
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+            background-color: var(--thumb-bg);
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+            transition: transform 0.2s ease;
+        }
+
+        html[data-theme="dark"] .theme-switch-track {
+            background-color: var(--track-on);
+        }
+
+        html[data-theme="dark"] .theme-switch-thumb {
+            transform: translateX(16px);
+        }
+
+        .container {
+            background-color: var(--bg-card);
+            width: 100%;
+            max-width: 500px;
+
+            padding: 35px 30px;
+            border-radius: 12px;
+
+            box-shadow: var(--card-shadow);
+
+            text-align: center;
+            transition: background-color 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        h1 {
+            color: var(--text-heading);
+            font-size: 28px;
+            margin: 0 0 5px;
+        }
+
+        .version {
+            color: var(--text-muted);
+            font-size: 12px;
+            margin-bottom: 24px;
+        }
+
+        /* Khu vực meme */
+
+        .meme-container {
+            margin: 0 auto 25px;
+            width: 100%;
+        }
+
+        .meme-image {
+            display: block;
+
+            max-width: 100%;
+            width: auto;
+            height: auto;
+
+            max-height: 260px;
+
+            object-fit: contain;
+
+            margin: 0 auto;
+
+            border-radius: 8px;
+        }
+
+        .meme-caption {
+            color: var(--text-primary);
+            font-size: 12px;
+            line-height: 1.5;
+
+            margin: 8px 0 0;
+
+            overflow-wrap: anywhere;
+        }
+
+        .meme-error {
+            color: var(--text-muted);
+            font-size: 12px;
+        }
+
+        /* Các nút chức năng */
+
+        .menu {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .menu-button {
+            display: block;
+            width: 100%;
+
+            padding: 16px 20px;
+
+            background-color: var(--btn-bg);
+            color: var(--btn-text);
+
+            text-decoration: none;
+            text-align: center;
+
+            font-size: 16px;
+            font-weight: bold;
+
+            border: none;
+            border-radius: 8px;
+
+            transition:
+                background-color 0.2s ease,
+                transform 0.2s ease,
+                box-shadow 0.2s ease;
+        }
+
+        .menu-button:hover {
+            background-color: var(--btn-hover);
+            transform: translateY(-2px);
+
+            box-shadow: var(--btn-shadow);
+        }
+
+        .menu-button:active {
+            transform: translateY(0);
+            box-shadow: none;
+        }
+
+        @media (max-width: 480px) {
+            .theme-switch {
+                top: 12px;
+                right: 12px;
+                padding: 7px 12px;
+                font-size: 12px;
+                gap: 8px;
+            }
+
+            .container {
+                padding: 28px 20px;
+            }
+
+            h1 {
+                font-size: 25px;
+            }
+
+            .meme-image {
+                max-height: 220px;
+            }
+
+            .menu-button {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <button
+        type="button"
+        id="dark-mode-switch"
+        class="theme-switch"
+        role="switch"
+        aria-checked="false"
+        aria-label="Chế độ tối"
+    >
+        <span class="theme-switch-track" aria-hidden="true">
+            <span class="theme-switch-thumb"></span>
+        </span>
+        <span>Chế độ tối</span>
+    </button>
+
+    <main class="container">
+
+        <h1>QT online web</h1>
+
+        <div class="version">
+            phiên bản beta 4
+        </div>
+
+        <!-- Meme ngẫu nhiên -->
+        <div class="meme-container" id="meme-container">
+            <p class="meme-error">Đang tải meme...</p>
+        </div>
+
+        <!-- Menu chính -->
+        <nav class="menu">
+
+            <a href="test_itf.html" class="menu-button">
+                Làm bài kiểm tra
+            </a>
+             <a href="dashboard_itf.html" class="menu-button">
+                Cá nhân
+            </a>
+            <a href="devnote_itf.html" class="menu-button">
+                Thông báo
+            </a>
+            <a href="devtool_itf.html" class="menu-button">
+                Dev tool
+            </a>
+
+        </nav>
+
+    </main>
+
+    <script>
+        (function () {
+            const THEME_KEY = "qt_theme";
+            const switchBtn = document.getElementById("dark-mode-switch");
+
+            function getCurrentTheme() {
+                return document.documentElement.getAttribute("data-theme") === "dark" ? "dark" : "light";
+            }
+
+            function syncSwitchUI(theme) {
+                if (!switchBtn) return;
+                switchBtn.setAttribute("aria-checked", String(theme === "dark"));
+            }
+
+            function setTheme(theme) {
+                const normalized = theme === "dark" ? "dark" : "light";
+                document.documentElement.setAttribute("data-theme", normalized);
+                syncSwitchUI(normalized);
+                try {
+                    localStorage.setItem(THEME_KEY, normalized);
+                } catch (e) {}
+            }
+
+            syncSwitchUI(getCurrentTheme());
+
+            if (switchBtn) {
+                switchBtn.addEventListener("click", function () {
+                    setTheme(getCurrentTheme() === "dark" ? "light" : "dark");
+                });
+            }
+
+            window.addEventListener("storage", function (event) {
+                if (event.key === THEME_KEY && (event.newValue === "dark" || event.newValue === "light")) {
+                    document.documentElement.setAttribute("data-theme", event.newValue);
+                    syncSwitchUI(event.newValue);
+                }
+            });
+        })();
+    </script>
+
+    <script>
+        const memeContainer = document.getElementById("meme-container");
+
+        async function loadRandomMeme() {
+            try {
+                const response = await fetch("meme-list.json");
+
+                if (!response.ok) {
+                    throw new Error("Không thể tải meme-list.json");
+                }
+
+                const memes = await response.json();
+
+                if (!Array.isArray(memes) || memes.length === 0) {
+                    throw new Error("Danh sách meme trống.");
+                }
+
+                const meme = memes[
+                    Math.floor(Math.random() * memes.length)
+                ];
+
+                if (
+                    typeof meme !== "string" ||
+                    !/^[a-zA-Z0-9_-]+\.(jpg|jpeg|gif)$/i.test(meme)
+                ) {
+                    throw new Error("Tên file meme không hợp lệ.");
+                }
+
+                const baseName = meme.replace(/\.[^.]+$/, "");
+
+                const image = document.createElement("img");
+
+                image.className = "meme-image";
+                image.alt = baseName;
+                image.src = "meme/" + meme;
+
+                await new Promise((resolve, reject) => {
+                    image.onload = resolve;
+                    image.onerror = reject;
+                });
+
+                let caption = "";
+
+                try {
+                    const captionResponse = await fetch(
+                        "meme/" + baseName + ".txt"
+                    );
+
+                    if (captionResponse.ok) {
+                        caption = await captionResponse.text();
+                    }
+                } catch (error) {
+                    console.warn("Không tải được caption:", error);
+                }
+
+                memeContainer.replaceChildren(image);
+
+                if (caption.trim()) {
+                    const captionElement = document.createElement("p");
+
+                    captionElement.className = "meme-caption";
+                    captionElement.textContent = caption.trim();
+
+                    memeContainer.appendChild(captionElement);
+                }
+
+            } catch (error) {
+                console.error("Lỗi tải meme:", error);
+
+                memeContainer.replaceChildren();
+
+                const message = document.createElement("p");
+
+                message.className = "meme-error";
+                message.textContent = "lỗi ;-;";
+
+                memeContainer.appendChild(message);
+            }
+        }
+
+        loadRandomMeme();
+    </script>
+
+</body>
+</html>

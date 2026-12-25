@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Chọn bài kiểm tra</title>
+
+    <!-- Áp dụng theme sớm để tránh nháy trắng khi nhảy file -->
+    <script>
+        (function () {
+            try {
+                var saved = localStorage.getItem("qt_theme");
+                var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+                var theme = (saved === "dark" || saved === "light") ? saved : (prefersDark ? "dark" : "light");
+                document.documentElement.setAttribute("data-theme", theme);
+            } catch (e) {}
+        })();
+    </script>
+
+    <style>
+        :root {
+            --bg-page: #f0f2f5;
+            --bg-card: #ffffff;
+            --bg-message: #f7f8fa;
+            --text-primary: #000000;
+            --text-heading: #2457a7;
+            --text-muted: #666666;
+            --back-bg: #e8edf5;
+            --back-hover: #d6e0f0;
+            --back-text: #2457a7;
+            --btn-bg: #2457a7;
+            --btn-hover: #194580;
+            --btn-text: #ffffff;
+            --card-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            --switch-bg: #ffffff;
+            --switch-border: rgba(36, 87, 167, 0.18);
+            --switch-text: #2457a7;
+            --track-off: #cbd5e1;
+            --track-on: #2457a7;
+            --thumb-bg: #ffffff;
+        }
+
+        html[data-theme="dark"] {
+            --bg-page: #0f172a;
+            --bg-card: #1e293b;
+            --bg-message: #273549;
+            --text-primary: #e2e8f0;
+            --text-heading: #60a5fa;
+            --text-muted: #94a3b8;
+            --back-bg: #273549;
+            --back-hover: #334155;
+            --back-text: #93c5fd;
+            --btn-bg: #2457a7;
+            --btn-hover: #3b82f6;
+            --btn-text: #ffffff;
+            --card-shadow: 0 4px 16px rgba(0, 0, 0, 0.45);
+            --switch-bg: #1e293b;
+            --switch-border: rgba(96, 165, 250, 0.35);
+            --switch-text: #e2e8f0;
+            --track-off: #475569;
+            --track-on: #60a5fa;
+            --thumb-bg: #ffffff;
+        }
+
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: var(--bg-page);
+            color: var(--text-primary);
+            margin: 0;
+            min-height: 100vh;
+            padding: 20px;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: background-color 0.2s ease, color 0.2s ease;
+        }
+
+        /* Switch chế độ tối ở góc trên bên phải */
+        .theme-switch {
+            position: fixed;
+            top: 16px;
+            right: 16px;
+            z-index: 100;
+
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+
+            padding: 8px 14px;
+            background-color: var(--switch-bg);
+            color: var(--switch-text);
+            border: 1px solid var(--switch-border);
+            border-radius: 999px;
+            box-shadow: var(--card-shadow);
+
+            font-family: Arial, sans-serif;
+            font-size: 13px;
+            font-weight: bold;
+            cursor: pointer;
+
+            transition:
+                background-color 0.2s ease,
+                color 0.2s ease,
+                border-color 0.2s ease,
+                transform 0.2s ease;
+        }
+
+        .theme-switch:hover {
+            transform: translateY(-1px);
+        }
+
+        .theme-switch:active {
+            transform: translateY(0);
+        }
+
+        .theme-switch-track {
+            position: relative;
+            width: 38px;
+            height: 22px;
+            border-radius: 999px;
+            background-color: var(--track-off);
+            transition: background-color 0.2s ease;
+            flex-shrink: 0;
+        }
+
+        .theme-switch-thumb {
+            position: absolute;
+            top: 3px;
+            left: 3px;
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+            background-color: var(--thumb-bg);
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+            transition: transform 0.2s ease;
+        }
+
+        html[data-theme="dark"] .theme-switch-track {
+            background-color: var(--track-on);
+        }
+
+        html[data-theme="dark"] .theme-switch-thumb {
+            transform: translateX(16px);
+        }
+
+        .container {
+            width: 100%;
+            max-width: 600px;
+
+            background-color: var(--bg-card);
+            padding: 30px;
+            border-radius: 12px;
+
+            box-shadow: var(--card-shadow);
+            transition: background-color 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        h1 {
+            color: var(--text-heading);
+            font-size: 28px;
+            text-align: center;
+
+            margin: 0 0 25px;
+        }
+
+        .back-button {
+            display: inline-block;
+            margin-bottom: 25px;
+
+            padding: 10px 16px;
+
+            background-color: var(--back-bg);
+            color: var(--back-text);
+
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: bold;
+
+            border-radius: 8px;
+
+            transition: background-color 0.2s ease, color 0.2s ease;
+        }
+
+        .back-button:hover {
+            background-color: var(--back-hover);
+        }
+
+        .test-list {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .test-button {
+            display: block;
+            width: 100%;
+
+            padding: 15px 18px;
+
+            background-color: var(--btn-bg);
+            color: var(--btn-text);
+
+            text-decoration: none;
+            text-align: left;
+
+            font-size: 16px;
+            font-weight: bold;
+
+            border-radius: 8px;
+
+            transition:
+                background-color 0.2s ease,
+                transform 0.2s ease;
+        }
+
+        .test-button:hover {
+            background-color: var(--btn-hover);
+            transform: translateY(-2px);
+        }
+
+        .message {
+            padding: 20px;
+            text-align: center;
+
+            color: var(--text-muted);
+            font-size: 15px;
+            line-height: 1.6;
+
+            background-color: var(--bg-message);
+            border-radius: 8px;
+            transition: background-color 0.2s ease, color 0.2s ease;
+        }
+
+        @media (max-width: 480px) {
+            .theme-switch {
+                top: 12px;
+                right: 12px;
+                padding: 7px 12px;
+                font-size: 12px;
+                gap: 8px;
+            }
+
+            .container {
+                padding: 22px 18px;
+            }
+
+            h1 {
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <button
+        type="button"
+        id="dark-mode-switch"
+        class="theme-switch"
+        role="switch"
+        aria-checked="false"
+        aria-label="Chế độ tối"
+    >
+        <span class="theme-switch-track" aria-hidden="true">
+            <span class="theme-switch-thumb"></span>
+        </span>
+        <span>Chế độ tối</span>
+    </button>
+
+    <main class="container">
+
+        <a href="index.html" class="back-button">
+            ← Quay lại
+        </a>
+
+        <h1>Chọn bài kiểm tra</h1>
+
+        <div id="test-list" class="test-list">
+            <div class="message">
+                Đang tải danh sách bài kiểm tra...
+            </div>
+        </div>
+
+    </main>
+
+    <script>
+        (function () {
+            const THEME_KEY = "qt_theme";
+            const switchBtn = document.getElementById("dark-mode-switch");
+
+            function getCurrentTheme() {
+                return document.documentElement.getAttribute("data-theme") === "dark" ? "dark" : "light";
+            }
+
+            function syncSwitchUI(theme) {
+                if (!switchBtn) return;
+                switchBtn.setAttribute("aria-checked", String(theme === "dark"));
+            }
+
+            function setTheme(theme) {
+                const normalized = theme === "dark" ? "dark" : "light";
+                document.documentElement.setAttribute("data-theme", normalized);
+                syncSwitchUI(normalized);
+                try {
+                    localStorage.setItem(THEME_KEY, normalized);
+                } catch (e) {}
+            }
+
+            syncSwitchUI(getCurrentTheme());
+
+            if (switchBtn) {
+                switchBtn.addEventListener("click", function () {
+                    setTheme(getCurrentTheme() === "dark" ? "light" : "dark");
+                });
+            }
+
+            window.addEventListener("storage", function (event) {
+                if (event.key === THEME_KEY && (event.newValue === "dark" || event.newValue === "light")) {
+                    document.documentElement.setAttribute("data-theme", event.newValue);
+                    syncSwitchUI(event.newValue);
+                }
+            });
+        })();
+    </script>
+
+    <script>
+        const testList = document.getElementById("test-list");
+
+        async function loadTests() {
+            try {
+                const response = await fetch("test-list.json");
+
+                if (!response.ok) {
+                    throw new Error("Không thể tải danh sách bài kiểm tra.");
+                }
+
+                const files = await response.json();
+
+                testList.replaceChildren();
+
+                if (!Array.isArray(files) || files.length === 0) {
+                    showMessage("Hiện chưa có bài kiểm tra nào.");
+                    return;
+                }
+
+                files.forEach(file => {
+                    // Chỉ chấp nhận tên file HTML hợp lệ.
+                    if (
+                        typeof file !== "string" ||
+                        !/^[a-zA-Z0-9_-]+\.html$/.test(file)
+                    ) {
+                        return;
+                    }
+
+                    const button = document.createElement("a");
+
+                    button.className = "test-button";
+                    button.href = "test/" + file;
+
+                    // Tên hiển thị chính là tên file, bỏ phần .html.
+                    button.textContent = file.slice(0, -5);
+
+                    testList.appendChild(button);
+                });
+
+                if (testList.children.length === 0) {
+                    showMessage("Hiện chưa có bài kiểm tra nào.");
+                }
+
+            } catch (error) {
+                console.error(error);
+
+                showMessage(
+                    "Không thể tải danh sách bài kiểm tra.<br>" +
+                    "Vui lòng kiểm tra file test-list.json."
+                );
+            }
+        }
+
+        function showMessage(message) {
+            const box = document.createElement("div");
+
+            box.className = "message";
+            box.innerHTML = message;
+
+            testList.replaceChildren(box);
+        }
+
+        loadTests();
+    </script>
+
+</body>
+</html>

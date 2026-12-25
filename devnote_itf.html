@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thông báo | QT Online Web</title>
+<script>
+(function () {
+    try {
+        var saved = localStorage.getItem("qt_theme");
+        var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        var theme = (saved === "dark" || saved === "light") ? saved : (prefersDark ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", theme);
+    } catch (e) {}
+})();
+</script>
+<style>
+:root {
+    --bg-page:#f0f2f5; --bg-card:#fff; --text-primary:#000;
+    --text-heading:#2457a7; --text-muted:#888;
+    --btn-bg:#2457a7; --btn-hover:#194580; --btn-text:#fff;
+    --card-shadow:0 4px 12px rgba(0,0,0,.08);
+    --switch-bg:#fff; --switch-border:rgba(36,87,167,.18); --switch-text:#2457a7;
+    --track-off:#cbd5e1; --track-on:#2457a7; --thumb-bg:#fff;
+    --note-border:#e2e8f0;
+}
+html[data-theme="dark"] {
+    --bg-page:#0f172a; --bg-card:#1e293b; --text-primary:#e2e8f0;
+    --text-heading:#60a5fa; --text-muted:#94a3b8;
+    --btn-bg:#2457a7; --btn-hover:#3b82f6; --btn-text:#fff;
+    --card-shadow:0 4px 16px rgba(0,0,0,.45);
+    --switch-bg:#1e293b; --switch-border:rgba(96,165,250,.35); --switch-text:#e2e8f0;
+    --track-off:#475569; --track-on:#60a5fa; --thumb-bg:#fff;
+    --note-border:#334155;
+}
+*,*::before,*::after{box-sizing:border-box}
+body {
+    font-family:Arial,sans-serif; background:var(--bg-page); color:var(--text-primary);
+    margin:0; min-height:100vh; padding:76px 20px 30px;
+    transition:background-color .2s ease,color .2s ease;
+}
+.theme-switch {
+    position:fixed; top:16px; right:16px; z-index:100; display:inline-flex;
+    align-items:center; gap:10px; padding:8px 14px; background:var(--switch-bg);
+    color:var(--switch-text); border:1px solid var(--switch-border); border-radius:999px;
+    box-shadow:var(--card-shadow); font: bold 13px Arial,sans-serif; cursor:pointer;
+    transition:background-color .2s,color .2s,border-color .2s,transform .2s;
+}
+.theme-switch:hover{transform:translateY(-1px)}
+.theme-switch-track{position:relative;width:38px;height:22px;border-radius:999px;background:var(--track-off);transition:background-color .2s;flex-shrink:0}
+.theme-switch-thumb{position:absolute;top:3px;left:3px;width:16px;height:16px;border-radius:50%;background:var(--thumb-bg);box-shadow:0 1px 3px #0004;transition:transform .2s}
+html[data-theme="dark"] .theme-switch-track{background:var(--track-on)}
+html[data-theme="dark"] .theme-switch-thumb{transform:translateX(16px)}
+.container{width:100%;max-width:820px;margin:0 auto}
+.header-card,.note-card,.status-card{
+    background:var(--bg-card); border-radius:12px; box-shadow:var(--card-shadow);
+    transition:background-color .2s ease,box-shadow .2s ease;
+}
+.header-card{text-align:center;padding:30px 26px;margin-bottom:22px}
+h1{color:var(--text-heading);font-size:28px;margin:0 0 5px}
+.version{color:var(--text-muted);font-size:12px;margin:0}
+.notes{display:flex;flex-direction:column;gap:16px}
+.note-card{padding:22px 24px;border:1px solid var(--note-border);text-align:left}
+.note-content{font-size:15px;line-height:1.65;overflow-wrap:anywhere;white-space:pre-wrap}
+.note-content strong{font-weight:700}
+.status-card{padding:22px;text-align:center;color:var(--text-muted);font-size:14px}
+.back-button{display:block;margin:22px auto 0;padding:14px 20px;width:100%;max-width:360px;background:var(--btn-bg);color:var(--btn-text);text-decoration:none;text-align:center;font-size:15px;font-weight:bold;border-radius:8px;transition:background-color .2s,transform .2s}
+.back-button:hover{background:var(--btn-hover);transform:translateY(-2px)}
+@media(max-width:480px){
+ body{padding:68px 12px 24px}
+ .theme-switch{top:12px;right:12px;padding:7px 12px;font-size:12px;gap:8px}
+ .header-card{padding:25px 18px}
+ h1{font-size:25px}
+ .note-card{padding:17px}
+ .note-content{font-size:14px}
+}
+</style>
+</head>
+<body>
+<button type="button" id="dark-mode-switch" class="theme-switch" role="switch" aria-checked="false" aria-label="Chế độ tối">
+    <span class="theme-switch-track" aria-hidden="true"><span class="theme-switch-thumb"></span></span>
+    <span>Chế độ tối</span>
+</button>
+
+<main class="container">
+    <header class="header-card">
+        <h1>Thông báo</h1>
+        <p class="version">QT online web · phiên bản beta 4</p>
+    </header>
+
+    <section id="notes" class="notes" aria-live="polite">
+        <div class="status-card">Đang tải thông báo...</div>
+    </section>
+
+    <a class="back-button" href="index.html">Về trang chủ</a>
+</main>
+
+<script>
+(function () {
+    const THEME_KEY = "qt_theme";
+    const switchBtn = document.getElementById("dark-mode-switch");
+
+    function currentTheme() {
+        return document.documentElement.getAttribute("data-theme") === "dark" ? "dark" : "light";
+    }
+    function syncSwitch(theme) {
+        switchBtn.setAttribute("aria-checked", String(theme === "dark"));
+    }
+    function setTheme(theme) {
+        const normalized = theme === "dark" ? "dark" : "light";
+        document.documentElement.setAttribute("data-theme", normalized);
+        syncSwitch(normalized);
+        try { localStorage.setItem(THEME_KEY, normalized); } catch (e) {}
+    }
+    syncSwitch(currentTheme());
+    switchBtn.addEventListener("click", () => setTheme(currentTheme() === "dark" ? "light" : "dark"));
+    window.addEventListener("storage", event => {
+        if (event.key === THEME_KEY && (event.newValue === "dark" || event.newValue === "light")) {
+            document.documentElement.setAttribute("data-theme", event.newValue);
+            syncSwitch(event.newValue);
+        }
+    });
+})();
+
+const notesContainer = document.getElementById("notes");
+
+function showStatus(message) {
+    const status = document.createElement("div");
+    status.className = "status-card";
+    status.textContent = message;
+    notesContainer.replaceChildren(status);
+}
+
+function validFilename(value) {
+    return typeof value === "string" &&
+        /^[a-zA-Z0-9 _.-]+\.txt$/i.test(value) &&
+        !value.includes("..");
+}
+
+async function loadNotes() {
+    try {
+        const response = await fetch("devnote.json", { cache: "no-store" });
+        if (!response.ok) throw new Error("Không thể tải devnote.json");
+        const files = await response.json();
+        if (!Array.isArray(files)) throw new Error("devnote.json phải là một danh sách tên file.");
+
+        notesContainer.replaceChildren();
+        if (files.length === 0) {
+            showStatus("Chưa có thông báo.");
+            return;
+        }
+
+        for (const filename of files) {
+            if (!validFilename(filename)) {
+                console.warn("Bỏ qua tên file thông báo không hợp lệ:", filename);
+                continue;
+            }
+
+            try {
+                const fileResponse = await fetch("devnote/" + encodeURIComponent(filename), { cache: "no-store" });
+                if (!fileResponse.ok) throw new Error("Không thể tải " + filename);
+                const content = await fileResponse.text();
+                const lines = content.replace(/^\uFEFF/, "").replace(/\r\n?/g, "\n").split("\n");
+
+                const card = document.createElement("article");
+                card.className = "note-card";
+                const body = document.createElement("div");
+                body.className = "note-content";
+
+                const firstLine = lines.shift() ?? "";
+                const heading = document.createElement("strong");
+                heading.textContent = firstLine;
+                body.appendChild(heading);
+
+                if (lines.length) {
+                    body.appendChild(document.createTextNode("\n" + lines.join("\n")));
+                }
+
+                card.appendChild(body);
+                notesContainer.appendChild(card);
+            } catch (error) {
+                console.error(error);
+                const card = document.createElement("article");
+                card.className = "note-card";
+                card.textContent = "Không thể tải thông báo: " + filename;
+                notesContainer.appendChild(card);
+            }
+        }
+
+        if (!notesContainer.children.length) showStatus("Không tìm thấy thông báo hợp lệ.");
+    } catch (error) {
+        console.error("Lỗi tải thông báo:", error);
+        showStatus("Không thể tải danh sách thông báo. Hãy kiểm tra devnote.json.");
+    }
+}
+
+loadNotes();
+</script>
+</body>
+</html>
