@@ -1,0 +1,266 @@
+tn 
+Những biến đổi trong cấu trúc của gene, liên quan đến một cặp nucleotide được gọi là
+đột biến điểm.
+allele mới.
+đột biến gene.
+thể đột biến.
+
+Đột biến điểm gồm các dạng
+mất, thêm hoặc thay thế một cặp nucleotide.
+mất, thêm một cặp nucleotide.
+mất, thêm, thay thế hoặc đảo một cặp nucleotide.
+mất, thêm hoặc thay thế một vài cặp nucleotide.
+
+Trong số các dạng đột biến sau đây, dạng nào thường gây hậu quả ít nghiêm trọng nhất?
+thay thế một cặp nucleotide.
+mất một cặp nucleotide.
+thêm một cặp nucleotide
+đột biến mất đoạn NST.
+
+Dạng đột biến gene phổ biến nhất là:
+Thay thế một cặp nucleotide.
+Mất đoạn DNA.
+Thêm hoặc mất một cặp nucleotide.
+Lặp đoạn DNA.
+
+Những cơ thể mang gene đột biến đã được biểu hiện ra thành kiểu hình được gọi là
+thể đột biến
+allele mới.
+đột biến gene.
+đột biến điểm.
+
+Dạng đột biến gene không làm thay đổi số lượng nucleotide trong gene là:
+Thay thế cặp nucleotide.
+Mất cặp nucleotide
+Thêm cặp nucleotide.
+Đảo đoạn nhiễm sắc thể.
+
+Gene A bị đột biến thành gene a, hai gene này có chiều dài bằng nhau nhưng gene a hơn gene A 1 liên kết hydrogen, chứng tỏ gene A đã xảy ra đột biến dạng
+thay thế cặp A - T bằng cặp G - C.
+thay thế cặp G - C bằng cặp A - T.
+thêm 1 cặp G - C.
+mất 1 cặp A - T.
+
+Hình vẽ dưới đây mô tả dạng đột biến nào? (Lưu ý: file gốc bị thiếu hình ảnh nên không thể xác định chắc chắn đáp án đúng)
+mất một cặp nucleotide.
+thêm một cặp nucleotide.
+thay thế hoặc đảo một cặp nucleotide.
+mất, thêm hoặc thay thế một vài cặp nucleotide.
+
+Một loài thực vật giao phấn ngẫu nhiên, allele A bị đột biến thành allele a, allele B bị đột biến thành allele b. Cho biết mỗi gene quy định một tính trạng, các allele trội là trội hoàn toàn. Cơ thể có kiểu gene nào sau đây là thể đột biến?
+aaBB.
+AaBB.
+AABb.
+AaBb.
+
+Một quần thể sinh vật có allele A bị đột biến thành allele a, allele B bị đột biến thành allele b. Biết các cặp gene tác động riêng rẽ và allele trội là trội hoàn toàn. Các kiểu gene nào sau đây là của thể đột biến?
+aaBb và Aabb
+AABB và AABb
+AABb và AaBb
+AaBb và AABb
+
+Khi nói về đột biến gene, phát biểu nào sau đây không đúng?
+Phần lớn đột biến điểm là dạng đột biến mất 1 cặp nucleotide.
+Đột biến gene có thể có lợi, có hại hoặc trung tính đối với thể đột biến.
+Đột biến gene là nguyên liệu sơ cấp của quá trình tiến hóa.
+Phần lớn đột biến gene xảy ra trong quá trình nhân đôi DNA.
+
+Khi nói về đột biến gene, phát biểu nào sau đây là không đúng?
+Đột biến điểm là dạng đột biến liên quan đến 1 số cặp nucleotide trong gene.
+Đột biến gene có thể tạo ra các allele mới làm phong phú thêm vốn gene trong quần thể.
+Trong tự nhiên, đột biến gene thường phát sinh với tần số rất thấp.
+Đột biến gene làm thay đổi cấu trúc của gene.
+
+Điều nào dưới đây không đúng khi nói về đột biến gene?
+đột biến gene luôn gây hại cho sinh vật vì làm biến đổi cấu trúc của gene.
+đột biến gene là nguồn nguyên liệu cho quá trình chọn giống và tiến hoá.
+đột biến gene có thể làm cho sinh vật ngày càng đa dạng, phong phú.
+đột biến gene có thể có lợi hoặc có hại hoặc trung tính.
+
+Công nghệ gene đang được sử dụng phổ biến hiện nay là
+công nghệ DNA tái tổ hợp.
+kĩ thuật tạo tế bào lai.
+kĩ thuật cắt gene.
+kĩ thuật nối gene.
+
+Theo lý thuyết, phân tử DNA tái tổ hợp là?
+Đoạn DNA của tế bào cho kết hợp với DNA của plasmid.
+Phân tử DNA lạ được chuyển vào tế bào nhận.
+Phân tử DNA được tìm thấy trong nhân của vi khuẩn.
+Một đoạn DNA cấu tạo nên các plasmid của vi khuẩn.
+
+Nguyên lí chung của việc tạo thực vật, động vật biến đổi gene là
+dựa trên nguyên lí DNA tái tổ hợp.
+dựa trên hoạt động enzyme.
+dựa trên quá trình kết hợp của gene giữa hai loài.
+dựa trên nguyên lí biểu hiện gene.
+
+Trong kĩ thuật tạo DNA tái tổ hợp, loại enzyme nào sau đây đã được sử dụng để xử lí thể truyền và gene cần chuyển để tạo cùng một loại “đầu dính”?
+Restrictase.
+Lipase.
+Amilase.
+Catalase.
+
+Trong công nghệ gene, các enzyme được sử dụng trong bước tạo DNA tái tổ hợp là
+Enzyme Restrictase và enzyme ligase.
+Enzyme Restrictase và enzyme DNA – polymerase.
+Enzyme ligase và enzyme DNA – polymerase.
+Enzyme DNA – polymerase và enzyme RNA – polymerase.
+
+Trong kỹ thuật chuyển gene, người ta thường dùng cấu trúc nào sau đây làm thể truyền?
+Virus hoặc plasmid.
+Virus hoặc vi khuẩn.
+Plasmid hoặc vi khuẩn.
+Plasmid hoặc nấm men.
+
+Sinh vật biến đổi gene là
+những sinh vật có hệ gene đã được biến đổi, chủ yếu là kết hợp gene có sẵn với gene mới từ loài khác.
+những sinh vật chứa gene ngoại lai trong hệ gen, được tạo ra nhờ kĩ thuật chuyển gen.
+những sinh vật có hệ gene đã được biến đổi, chủ yếu là biến đổi gene có sẵn của loài.
+những sinh vật có hệ gene đã được biến đổi, chủ yếu là chỉnh sửa gene có sẵn của loài.
+
+Chủng vi khuẩn E.Coli có khả năng sản xuất insulin của người là thành tựu của
+công nghệ gene.
+nhân bản vô tính.
+lai hữu tính.
+gây đột biến.
+
+Sinh vật nào sau đây không được xem là sinh vật biến đổi gene?
+Dâu tằm tam bội có năng suất lá cao
+Lúa “gạo vàng” có khả năng tổng hợp β- caroten trong hạt.
+Cừu có khả năng sản sinh ra protein trong sữa của chúng.
+Cà chua có gene làm chín quả đã bị bất hoạt.
+
+Plasmid là DNA vòng, mạch kép có trong
+tế bào chất của tế bào vi khuẩn.
+nhân tế bào các loài sinh vật.
+nhân tế bào tế bào vi khuẩn.
+nhân, ti thể, lục lạp.
+
+Tập hợp đầy đủ tất cả trình tự DNA của một sinh vật được gọi là
+hệ gene.
+gene.
+nhiễm sắc thể.
+vốn gene.
+
+Vector chuyển gene được sử dụng phổ biến là
+plasmid.
+E. coli.
+virus.
+thực khuẩn thể.
+
+Nguyên lí của công nghệ tái tổ hợp DNA là
+nguyên tắc bổ sung.
+nguyên lí khuếch tán.
+nguyên lý biểu hiện của gene.
+nguyên lí thụ động.
+
+Ở cà chua biến đổi gene, quá trình chín của quả bị chậm lại nên có thể vận chuyển đi xa hoặc để lâu mà không bị hỏng. Nguyên nhân của hiện tượng này là do:
+Gene sản sinh ra ethylen đã bị bất hoạt.
+Gene sản sinh ra ethylen đã được hoạt hóa.
+Cà chua này là thể đột biến.
+Cà chua này đã được chuyển gene kháng vius.
+
+Khẳng định nào sau đây về nhiễm sắc thể là không đúng?
+Nhiễm sắc thể ở sinh vật nhân sơ được cấu tạo từ RNA và protein histone.
+Nhiễm sắc thể là cấu trúc nằm trong nhân tế bào nhân thực.
+Nhiễm sắc thể ở sinh vật nhân thực được cấu tạo từ DNA và protein histone.
+Nhiễm sắc thể có kích thước chiều ngang lớn nhất ở kì giữa của nguyên phân.
+
+Ở sinh vật nhân thực, nhiễm sắc thể được cấu trúc bởi 2 thành phần chủ yếu là:
+DNA và protein histone
+RNA và protein
+DNA và tRNA
+DNA và mRNA
+
+Trong các mức cấu trúc siêu hiển vi của nhiễm sắc thể điển hình ở sinh vật nhân thực, mức cấu trúc nào sau đây có đường kính 10 nm?
+sợi cơ bản.
+sợi siêu xoắn.
+nucleosome.
+sợi nhiễm sắc.
+
+Trình tự nucleotide trong DNA có tác dụng bảo vệ và làm các NST không dính vào nhau nằm ở
+hai đầu mút NST.
+tâm động.
+eo thứ cấp.
+điểm khởi đầu nhân đôi
+
+Trong chu kì tế bào, nhiễm sắc thể co xoắn cực đại và quan sát được rõ nhất dưới kính hiển vi vào
+kì giữa.
+kì trung gian.
+kì sau.
+kì cuối.
+
+Đơn vị nhỏ nhất trong cấu trúc nhiễm sắc thể gồm đủ 2 thành phần DNA và protein histone là
+nucleosome.
+polisome.
+nucleotide.
+sợi cơ bản.
+
+Cấu trúc nào sau đây có số lần cuộn xoắn nhiều nhất?
+chromatid ở kì giữa.
+sợi nhiễm sắc.
+DNA.
+nucleosome.
+/tn
+ds
+Các phát biểu dưới đây là đúng hay sai khi nói về công nghệ gene?
+DNA tái tổ hợp phải từ hai nguồn DNA có quan hệ loài gần gũi.
+F
+Gene đánh dấu có chức năng phát hiện tế bào đã nhận DNA tái tổ hợp.
+T
+Plasmid là thể truyền duy nhất được sử dụng trong kĩ thuật chuyển gene.
+F
+Các đoạn DNA được nối lại với nhau nhờ xúc tác của enzyme DNA – ligase
+T
+
+Các phát biểu sau đây là đúng hay sai khi nói về hệ gene của sinh vật?
+Hệ gene là toàn bộ lượng vật chất di truyền trong tế bào của sinh vật
+F
+Hệ gene của sinh vật nhân thực bao gồm tập hợp phân tử DNA trên NST trong nhân tế bào và trong bào quan ti thể, lục lạp
+T
+Hệ gene của sinh vật nhân sơ bao gồm tập hợp phân tử DNA vòng trên NST trong nhân tế bào và trong bào quan ti thể, lục lạp
+F
+Việc hoàn thành giải trình tự hệ gene người lần đầu vào năm 2001
+T
+
+Hình 2.2 minh hoạ cấu trúc siêu hiển vi của nhiễm sắc thể. Phân tích hình minh hoạ và kiến thức về nhiễm sắc thể, hãy cho biết các nhận định sau đây là Đúng hay Sai. (thiếu hình)
+Cấu trúc (3) là sợi siêu xoắn có đường kính là 30 nm.
+F
+Cấu trúc (4) là 2 sợi chromatid tạo nên cấu trúc nhiễm sắc thể kép.
+T
+Cấu trúc (1) là nucleosome được cấu tạo bởi 8 protein loại histone và 147 cặp nucleotide.
+T
+Nhiễm sắc thể là cấu trúc chứa gene nằm trong tế bào chất của tế bào nhân thực.
+F
+
+Khi nói về nhiễm sắc thể, mỗi phát biểu sau đây là đúng hay sai?
+Nhiễm sắc thể là vật chất di truyền ở cấp độ phân tử.
+F
+Nhiễm sắc thể gồm hai loại: nhiễm sắc thể giới tính và nhiễm sắc thể thường.
+T
+Nhiễm sắc thể thường và nhiễm sắc thể giới tính trong tế bào soma ở trạng thái lưỡng bội (2n) luôn tồn tại thành từng cặp tương đồng.
+F
+Ở các giao tử, số lượng nhiễm sắc thể giảm đi một nửa.
+T
+
+Công nghệ DNA tái tổ hợp đã có nhiều thành tựu đột phá, như tạo sinh vật biến đổi gene. Hình bên thể hiện các bước tạo DNA tái tổ hợp; trong đó, gene M của một loài nấm sợi được nối với vector plasmid T để tạo thành plasmid Z. Biết rằng, các thí nghiệm được thực hiện trong điều kiện tối ưu, không có đột biến phát sinh. (thiếu hình)
+Plasmid Z là phân tử DNA tái tổ hợp.
+T
+Enzyme giới hạn S có tác dụng phân cắt liên kết phosphodiester giữa các nucleotide.
+T
+Plasmid Z có kích thước 6350 cặp nucleotide.
+F
+Nếu plasmid Z bị cắt bằng enzyme giới hạn S thì tạo ra 2 đoạn DNA khác nhau.
+T
+
+Khi quan sát quá trình phân bào của các tế bào (2n) thuộc cùng một mô ở một loài sinh vật, một học sinh vẽ lại được sơ đồ với đầy đủ các giai đoạn khác nhau như hình sau. Các phát biểu sau đây là đúng hay sai? (thiếu hình)
+Quá trình phân bào của các tế bào này là quá trình nguyên phân.
+T
+Bộ NST lưỡng bội của loài trên là 2n = 8.
+F
+Ở giai đoạn (b), tế bào có 8 phân tử DNA thuộc 4 cặp nhiễm sắc thể.
+F
+Thứ tự các giai đoạn xảy ra: (a) (bị thiếu phần còn lại trong file gốc)
+F
+/ds

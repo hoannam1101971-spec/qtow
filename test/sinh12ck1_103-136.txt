@@ -1,0 +1,264 @@
+tn
+Nhà khoa học nào sau đây phát hiện ra hiện tượng di truyền liên kết với giới tính ở ruồi giấm?
+T.H. Moocgan.
+J. Mono.
+K. Coren.
+G.J. Menđen.
+
+Ở ruồi giấm, allele A quy định mắt đỏ trội hoàn toàn so với allele a quy định mắt trắng; Gene nằm trên vùng không tương đồng của nhiễm sắc thể X. Kiểu gene của ruồi mắt trắng có kí hiệu là:
+XaY, XaXa.
+XAXa, XAY.
+XAY, XaY.
+XAXa, XaXa.
+
+Ở ruồi giấm, xét 1 gene nằm ở vùng không tương đồng trên NST giới tính X có 2 allele là A và a. Theo lí thuyết, cách viết kiểu gene nào sau đây sai?
+XAYA
+XAXa.
+XAY.
+XaXa.
+
+Ở ruồi giấm, gene quy định màu mắt nằm trên NST giới tính X không có allele tương ứng trên Y gồm có 2 allele: allele A quy định mắt đỏ trội hoàn toàn so với allele a quy định mắt trắng. Kiểu gene của ruồi đực mắt đỏ có kí hiệu là
+XAY
+XAXA
+XaXa
+XAXa
+
+Nhóm sinh vật nào sau đây có giới đực mang cặp NST giới tính là ZZ, giới cái mang cặp NST giới tính là ZW?
+Gà, bồ câu, chim sẻ.
+Thỏ, ruồi giấm, sư tử.
+Hổ, báo, mèo rừng.
+Trâu, bò, hươu.
+
+Ở nhóm động vật nào sau đây, giới đực chỉ mang bộ NST đơn bội?
+Ong, kiến, rệp.
+Thỏ, ruồi giấm, chim.
+Gà, bồ câu và bướm tằm.
+Dế, châu chấu, cào cào.
+
+Ở người, bệnh mù màu do đột biến lặn nằm trên nhiễm sắc thể giới tính X gây nên (Xm), gene trội M tương ứng quy định mắt bình thường. Một cặp vợ chồng sinh được một con trai bình thường và một con gái mù màu. Kiểu gene của cặp vợ chồng này là
+XMXm × XmY.
+XMXM × XMY.
+XMXm × XMY.
+XMXM × XmY
+
+Ở người bệnh mù màu là do đột biến gene lặn nằm trên NST giới tính X gây nên (Xm). Nếu mẹ bình thường, bố bị mù màu thì con trai bị mù màu của họ đã nhận Xm từ ai?
+Mẹ
+Bố
+Bà nội.
+Ông nội.
+
+Ở người, gene quy định tật dính ngón tay 2 và 3 nằm trên NST Y, không có allele tương ứng trên NST X. Một người đàn ông bị tật dính ngón tay 2 và 3 lấy vợ bình thường, sinh con trai bị tật dính ngón tay 2 và 3. Người con trai này đã nhận gene gây tật dính ngón tay từ ai?
+Bố
+Bà nội.
+Ông ngoại.
+Mẹ
+
+Ở ruồi giấm, allele A quy định mắt đỏ trội hoàn toàn so với allele a quy định mắt trắng. Biết rằng không xảy ra đột biến. Cho phép lai P: XAXa × XAY cho thế hệ con F1. Theo lý thuyết, phát biểu nào sau đây đúng với F1?
+Không xuất hiện ruồi cái mắt trắng.
+100% ruồi đực mắt đỏ.
+50% ruồi cái mắt trắng.
+100% ruồi đực mắt trắng.
+
+Trong quá trình nuôi tằm lấy tơ, người nông dân nhận thấy tằm đực cho năng suất cao hơn tằm cái nên người ta giữ lại các trứng nở ra tằm đực. Gene quy định màu vỏ trứng nằm trên nhiễm sắc thể giới tính Z, không có allele trên W, trong đó allele A quy định trứng có màu sẫm, a quy định trứng có màu sáng. Cặp lai nào dưới đây để trứng màu sẫm luôn nở tằm đực, còn trứng màu sáng luôn nở tằm cái?
+♂ ZaZa × ♀ ZAW.
+♀ ZAZA × ♂ ZaW.
+♀ ZAZa × ♂ ZaW.
+♀ ZAZa × ♂ ZAW.
+
+Xét 2 cặp gen cùng nằm trên 1 cặp NST, không có đột biến. Cách viết kiểu gen nào sau đây là đúng?
+AB/ab.
+AaBb.
+AA/BB.
+aa/bb.
+
+Ở một loài động vật, xét hai gene (M, m) và (N, n) cùng nằm trên một cặp nhiễm sắc thể tương đồng, cách nhau 20cM. Con đực có kiểu gene MN/mN có thể tạo ra số loại giao tử tối đa là
+2.
+1.
+4.
+3.
+
+Một cá thể có kiểu gene BD/bd giảm phân tạo ra 4 loại giao tử. Biết trong quá trình giảm phân không xảy ra đột biến. Tỉ lệ giao tử Bd có thể là
+20%
+30%
+40%
+50%
+
+Cho biết mỗi gene quy định một tính trạng, allele trội là trội hoàn toàn, các gene liên kết với nhau. Theo lý thuyết, phép lai nào sau đây cho đời con có tỉ lệ phân li kiểu gene giống với tỉ lệ phân li kiểu hình?
+AB/ab × ab/ab
+AB/ab × AB/ab
+AB/ab × Ab/ab
+Ab/ab × Ab/ab
+
+Trên một nhiễm sắc thể, xét 4 gene A, B, C và D. Bằng thực nghiệm, người ta biết được khoảng cách tương đối giữa các gene là: BD = 20 cM; AC = 25 cM; AB = AD = 10 cM; BC = 15 cM. Trật tự sắp xếp nào sau đây là phù hợp với vị trí của 4 gene trên nhiễm sắc?
+CBAD
+ABDC.
+DBCA.
+CABD.
+
+Cơ sở của hiện tượng hoán vị gene là:
+Hiện tượng trao đổi chéo giữa các chromatid trong cặp NST kép tương đồng ở kì đầu của GP I
+Sự phân li độc lập và tổ hợp ngẫu nhiên các NST trong giảm phân
+Giảm phân và thụ tinh
+Trao đổi chéo giữa các chromatid trong các NST kép ở kì đầu giảm phân I
+
+Ngành khoa học nghiên cứu về sự di truyền và biến dị ở người được gọi là
+di truyền học người.
+liệu pháp gene.
+y học tư vấn.
+di truyền y học.
+
+Có thể phát hiện hội chứng Down ở thai nhi nhờ sử dụng phương pháp hay kĩ thuật nào sau đây?
+Chọc lấy dịch ối.
+Nghiên cứu phả hệ.
+Liệu pháp gene.
+Nghiên cứu trẻ đồng sinh.
+
+Sơ đồ dùng để ghi lại sự di truyền của một hoặc vài tính trạng từ thế hệ này sang thế hệ khác trong một dòng họ được gọi là
+phả hệ.
+nhiễm sắc thể đồ.
+bản đồ di truyền.
+cây phát sinh chủng loại.
+
+Ở người, gene quy định máu khó đông nằm trên NST X, không có allele tương ứng trên NST Y. Một người đàn ông bị bệnh lấy vợ bình thường, sinh con trai bị bệnh. Dự đoán nào sau đây đúng?
+Người vợ mang allele gây bệnh.
+Tất cả các con gái của họ đều không bị bệnh này.
+Xác suất sinh ra một người con trai bình thường của họ là 50%.
+Bệnh này chỉ biểu hiện ở nam mà không biểu hiện ở nữ.
+
+Khi nói về nhiệm vụ của di truyền y học tư vấn, phát biểu nào sau đây không đúng?
+Góp phần chế tạo ra một số loại thuốc chữa bệnh di truyền.
+Định hướng sinh đẻ để dự phòng và hạn chế hậu quả xấu của các bệnh di truyền.
+Cho lời khuyên về việc kết hôn giữa những người có nguy cơ mang gene gây bệnh ở trạng thái dị hợp.
+Chẩn đoán, cung cấp thông tin và cho lời khuyên về khả năng mắc một loại bệnh di truyền nào đó ở thế hệ sau.
+
+Di truyền y học là ngành khoa học vận dụng những hiểu biết về di truyền học người vào y học
+giúp cho việc giải thích, chẩn đoán, phòng ngừa, hạn chế các bệnh, tật di truyền và điều trị trong một số trường hợp bệnh lí.
+để giải thích, chẩn đoán các tật, bệnh di truyền.
+để điều trị trong một số trường hợp bệnh lí.
+chỉ để phòng ngừa, hạn chế các bệnh, tật di truyền.
+
+Đối với một bệnh di truyền do gene đột biến trội nằm trên NST thường quy định, nếu một trong hai bố mẹ bình thường, người kia mắc bệnh thì khả năng con của họ mắc bệnh là
+50%.
+25%.
+0%.
+75%.
+
+Sự di truyền nhóm máu ở người do 1 gene có 3 alelle IA, IB, IO, quan hệ trội, lặn giữa các alelle lần lượt IA = IB > IO. Có hai chị em gái mang nhóm máu khác nhau là AB và O. Biết rằng ông bà ngoại họ đều là nhóm máu A. Vậy kiểu gene bố và mẹ của hai chị em này là
+IBIO và IAIO
+IAIO và IBIB
+IBIO và IAIB
+IAIB và IAIO
+
+Hiện tượng di truyền gene ngoài nhân được phát hiện bởi nhà khoa học nào sau đây?
+Correns
+Mendel
+Morgan
+Watson
+
+Ở người, bệnh động kinh do đột biến điểm ở một gene nằm trong ti thể gây ra. Phát biểu nào sau đây là đúng khi nói về đặc điểm di truyền của bệnh này?
+Nếu mẹ bị bệnh, bố không bị bệnh thì các con của họ đều bị bệnh.
+Bệnh này chỉ gặp ở nữ giới mà không gặp ở nam giới.
+Nếu mẹ bình thường, bố bị bệnh thì tất cả các con trai của họ đều bị bệnh
+Nếu mẹ bình thường, bố bị bệnh thì tất cả con gái của họ đều bị bệnh
+
+Ở một loài thực vật, tính trạng màu sắc hoa do gen nằm trong tế bào chất quy định. Lấy hạt phấn của cây hoa vàng thụ phấn cho cây hoa đỏ (P), thu được F1. Cho F1 tự thụ phấn thu được F2. Theo lí thuyết, kiểu hình ở F2 gồm:
+100% cây hoa đỏ.
+50% cây hoa đỏ và 50% cây hoa vàng.
+100% cây hoa vàng.
+75% cây hoa đỏ và 25% cây hoa đỏ.
+
+Hiện tượng lá có đốm xanh và trắng ở cây vạn niên thanh là do:
+Đột biến bạch tạng do gene trong lục lạp.
+Đột biến bạch tạng do gene trong nhân.
+Đột biến bạch tạng do gene ngoài tế bào chất.
+Đột biến bạch tạng do gene trong ti thể.
+
+Đặc điểm nào dưới đây là của hiện tượng di truyền qua tế bào chất?
+Không tuân theo các quy luật của thuyết di truyền NST.
+Số lượng gene ngoài NST ở các tế bào con là giống nhau.
+Có đặc điểm di truyền giống như gene trên NST.
+Có sự phân chia đồng đều gene ngoài NST cho các tế bào con.
+
+Trong một gia đình, gene trong ti thể của người con trai có nguồn gốc từ:
+Ti thể của mẹ.
+Nhân tế bào của cơ thể mẹ.
+Ti thể của bố.
+Ti thể của bố hoặc mẹ.
+
+Ở sinh vật nhân thực, các gen nằm ở tế bào chất
+chủ yếu được mẹ truyền cho con qua tế bào chất của trứng.
+chỉ biểu hiện kiểu hình ở giới cái.
+luôn phân chia đều cho các tế bào con.
+luôn tồn tại thành từng cặp allele
+/tn
+ds
+Khi nói về hoán vị gene, mỗi phát biểu dưới đây là đúng hay sai?
+Hoán vị gene xảy ra do hiện tượng trao đổi chéo giữa 2 chromatid cùng nguồn của cặp nhiễm sắc thể tương đồng ở kì đầu 1.
+F
+Hoán vị gene tạo điều kiện cho sự tái tổ hợp của các gene không allele trên nhiễm sắc thể.
+T
+Hoán vị gene làm xuất hiện biến dị tổ hợp cung cấp nguyên liệu cho tiến hóa và chọn giống.
+T
+Các gene càng xa nhau trên nhiễm sắc thể càng khó xảy ra hoán vị.
+F
+
+Khảo sát sự di truyền bệnh M ở người qua ba thế hệ như sau: Mỗi nhận đinh sau đây đúng hay sai? (thiếu hình)
+Bệnh do gen lặn trên NST thường quy định.
+T
+Tất cả những người không bị bệnh đều không mang gen gây bệnh
+F
+Có 7 người biết chính xác kiểu gen.
+F
+Xác suất để người III-2 không mang gen bệnh là 1/3.
+T
+
+Khảo sát sự di truyền bệnh M ở người qua ba thế hệ như sau Mỗi nhận định sau đây là Đúng hay Sai về phả hệ này? (thiếu hình)
+Xác suất để người III-2 mang gene bệnh là 0,67
+T
+Người nam II-2 chắc chắn mang alen gây bệnh
+T
+Người III-2 mang alen gây bệnh do bố truyền cho
+F
+Việc xác định quy luật di truyền có thể dựa vào cặp vợ chồng I-1 và I-2
+F
+
+Cho hình dưới đây, là hình ảnh chụp bộ NST bất thường của một người. Mỗi nhận định sau là ĐÚNG hay SAI khi nói tình trạng người này? (thiếu hình)
+Người này trong tế bào có 47 NST.
+F
+Hội chứng này chỉ gặp ở người nữ.
+T
+Đây là đột biến lệch bội thể một và trong cơ thể người này có 23 nhiễm sắc thể.
+F
+Chọc dò dịch ối đem phân tích bộ NST của tế bào có thể phát hiện sớm bệnh.
+T
+
+Khi nói về hiện tượng di truyền gene ngoài nhân. Các phát biểu dưới đây là đúng hay sai?
+Hiện tượng di truyền gene ngoài nhân được phát hiện bởi Correns
+T
+Gene ngoài nhân được tìm thấy ở ti thể, lục lạp
+T
+Phép lai đã giúp Correns phát hiện ra sự di truyền gene ngoài nhân là lai cận huyết
+F
+Tính trạng túm lông trên vành tai ở nam giới là di truyền gene ngoài nhân
+F
+
+Phát biểu sau nói về sự di truyền ngoài nhân. Cho biết các phát biểu bên dưới là đúng hay sai?
+Sự di truyền của các gene ngoài nhân không tuân theo các quy luật di truyền nhiễm sắc thể
+T
+Gene ngoài nhân luôn phân chia đồng đều cho các tế bào con trong phân bào
+F
+Nếu bố mẹ có kiểu hình khác nhau thì kết quả của phép lai thuận và nghịch khác nhau
+T
+Tính trạng do gene ngoài nhân quy định phân bố không đều ở hai giới
+F
+
+Phép lai giữa cây lá xanh với cây lá đốm thu được F1 100% lá xanh, cho cây F1 tự thụ phấn bắt buộc thu được F2 có 100% lá xanh, cho F2 tiếp tục tự thụ phấn F3 thu được 100% lá xanh. Cho biết các phát biểu bên dưới là đúng hay sai?
+Màu lá xanh trội hoàn toàn so với màu lá đốm
+F
+Màu lá đốm là do gene gây chết tạo nên
+F
+Màu lá do hai cặp gene tương tác với nhau quy định.
+F
+Màu lá do gene nằm ở lục lạp của tế bào thực vật chi phối.
+T
+/ds

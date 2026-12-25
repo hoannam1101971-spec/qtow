@@ -1,0 +1,266 @@
+tn
+Trong cấu trúc phân tử DNA, các nucleotide giữa hai mạch bắt cặp theo nguyên tắc bổ sung nào sau đây?
+A=T, G≡C.
+A=U, G≡C.
+A≡T, G=C.
+A≡U, G=C.
+
+Phân tử DNA có chức năng nào sau đây?
+Mang, bảo quản và truyền đạt thông tin di truyền.
+Mang thông tin quy định sản phẩm là polypeptide hoặc RNA.
+Làm khuôn cho quá trình tổng hợp chuỗi polypeptide.
+Vận chuyển amino acid đến ribosome và tiến hành dịch mã.
+
+Một phân tử DNA có cấu trúc xoắn kép, giả sử phân tử này có tỉ lệ A+T/G+C =1/4 thì tỉ lệ nucleotide loại G của phân tử DNA này là bao nhiêu?
+40%
+50%
+60%
+20%
+
+Loại đơn phân nào sau đây cấu tạo nên DNA?
+Nucleotide.
+Amino acid.
+Glucose.
+Acid béo.
+
+Một đoạn của phân tử DNA mang thông tin mã hoá cho một chuỗi polypeptide hay một phân tử RNA được gọi là
+Gene.
+Mã di truyền.
+Codon.
+Anticodon.
+
+Quá trình tái bản DNA được thực hiện theo nguyên tắc gì?
+Nguyên tắc bổ sung và nguyên tắc bán bảo toàn.
+Hai mạch được tổng hợp theo nguyên tắc bổ sung song song liên tục.
+Một mạch được tổng hợp gián đoạn, một mạch được tổng hợp liên tục.
+Mạch liên tục hướng vào, mạch gián đoạn hướng ra chạc ba tái bản.
+
+Trong quá trình nhân đôi DNA, enzyme có vai trò lắp ráp các nucleotide tự do tạo mạch đơn mới theo nguyên tắc bổ sung là
+DNA polimerase.
+Amylase.
+Ligase.
+RNA polimerase.
+
+Trên mạch 1 của một đoạn phân tử DNA có trình tự nucleotide: 3’ …TACAGCGTCATG… 5’ thì trình tự nucleotide tương ứng ở mạch 2 của đoạn phân tử DNA đó là:
+5’ … ATGTCGCAGTAC… 3’.
+3’ … ATGTCGCAGTAC… 5’.
+5’ … AUGUCGCAGUAC… 3’.
+3’ … AUGUCGCAGUAC… 5’.
+
+Trong quá trình nhân đôi DNA, nucleotide loại A trên mạch khuôn liên kết với loại nucleotide nào ở môi trường nội bào?
+T.
+G.
+C.
+U.
+
+Đơn phân chỉ có ở RNA mà không có ở DNA là nucleotide nào?
+Uracil.
+Guanine.
+Adenine.
+Thymine.
+
+RNA nào có chức năng vận chuyển amino acid?
+tRNA.
+rRNA.
+mRNA.
+DNA.
+
+Loại enzyme nào sau đây trực tiếp tham gia vào quá trình phiên mã các gene cấu trúc ở sinh vật nhân sơ?
+RNA polymerase.
+DNA polymerase.
+Ligase.
+Restriction.
+
+Dịch mã là quá trình sinh tổng hợp sản phẩm nào?
+Protein.
+DNA.
+mRNA.
+tRNA.
+
+Trong quá trình dịch mã, phân tử nào có chức năng làm khuôn cho quá trình dịch mã?
+mRNA.
+rRNA.
+tRNA.
+DNA.
+
+Trong quá trình phiên mã, nucleotide loại T của mạch gốc liên kết bổ sung với loại nucleotide nào ở môi trường nội bào?
+A.
+U.
+G.
+T.
+
+Loại nucleic acid nào sau đây là thành phần cấu tạo của ribosome?
+rRNA.
+mRNA.
+tRNA.
+DNA.
+
+Hình sau mô tả sơ đồ một đơn vị tái bản (nhân đôi) DNA. Mũi tên chỉ chiều di chuyển của enzyme tháo xoắn. Các đoạn I, II, III, IV là các mạch đơn DNA mới được tổng hợp dựa trên mạch khuôn DNA mẹ. Theo lí thuyết, quá trình tổng hợp mạch DNA nào diễn ra gián đoạn? (Lưu ý: file gốc bị thiếu hình ảnh nên không thể xác định chắc chắn vị trí đoạn mạch I, II, III, IV)
+III và IV.
+I và IV.
+II và III.
+I và II.
+
+Một đoạn polypeptide gồm 4 amino acid có trình tự: Val - Trp - Phe - Pro. Biết các codon trên mRNA mã hóa các amino acid tương ứng như sau: Trp - UGG ; Val - GUU; Phe - UUU ; Pro – CCA. Trình tự nucleotide trên đoạn mạch gốc của gene mang thông tin mã hóa cho đoạn polypeptide nói trên như thế nào?
+3’CAA - ACC - AAA - GGT5’.
+3’TGG - AAA - GGT - CCA5’.
+5’CAA - ACC - TTT - GGT3’.
+5’TGG - TGG - AAG - CCA3’.
+
+Loại acid nuclêic nào sau đây mang bộ ba đối mã (anticodon)?
+tRNA.
+DNA.
+rRNA.
+mRNA.
+
+Đặc điểm nào không đúng với mã di truyền:
+Mã di truyền mang tính thoái hóa tức mỗi bộ ba mã hóa cho nhiều amino acid.
+Mã di truyền có tính phổ biến tức là tất cả các loài sinh vật đều dùng chung bộ mã di truyền trừ một vài ngoại lệ.
+Mã di truyền mang tính đặc hiệu tức là mỗi bộ ba chỉ mã hóa cho một amino acid .
+Mã di truyền là mã bộ ba.
+
+Bộ ba GUU chỉ mã hóa cho amino acid Valine, đây là ví dụ chứng minh:
+Mã di truyền có tính dặc hiệu.
+Mã di truyền có tính phổ biến.
+Mã di truyền có tính thoái hóa.
+Mã di truyền là mã bộ ba.
+
+Amino acid Methyonine được mã hóa bằng bộ ba:
+AUG.
+AUC.
+AUU.
+GUA.
+
+Ở sinh vật nhân sơ, amino acid mở đầu cho việc tổng hợp chuỗi polypeptide là:
+Formyl Methionine.
+Methionine.
+Valine.
+Glutamic.
+
+Bộ ba kế tiếp mã mở đầu trên mRNA là 5’AGC3’, bộ ba đối mã tương ứng bộ ba đó trên tRNA là:
+5’GCU3’.
+5’CGU3’.
+5’UGC3’.
+5’TGC3’.
+
+Mối quan hệ giữa gene và tính trạng được biểu hiện qua sơ đồ:
+Gene (DNA) → mRNA → Polypeptide → Protein → Tính trạng.
+Gene (DNA) → mRNA → tRNA → Protein → Tính trạng.
+Gene (DNA) → mRNA → tRNA → Polypeptide → Tính trạng.
+Gene (DNA) → tRNA → Polypeptide → Protein → Tính trạng.
+
+Khi xác định quan hệ huyết thống giữa hai người bất kì, phân tích loại phân tử sinh học nào sau đây cho kết quả chính xác nhất?
+DNA.
+RNA.
+Protein.
+Carbohydrate.
+
+Điều hòa hoạt động của gene chính là:
+điều hòa lượng sản phẩm của gene được tạo ra.
+điều hòa lượng mRNA của gene được tạo ra.
+điều hòa lượng tRNA của gene được tạo ra.
+điều hòa lượng rRNA của gene được tạo ra.
+
+Vùng khởi động (P) trong operon Lac là nơi:
+RNA polymerase bám vào để khởi đầu quá trình phiên mã.
+Protein ức chế bám vào để ngăn phiên mã.
+Lactose bám vào để kích hoạt gene .
+Diễn ra quá trình dịch mã.
+
+Trong cơ chế điều hòa hoạt động gen của vi sinh vật nhân sơ, theo mô hình opêron Lac, gen điều hoà (lacI) có vai trò gì?
+Mang thông tin quy định cấu trúc prôtêin ức chế
+Tiếp xúc với enzim ARN pôlimeraza để xúc tác quá trình phiên mã
+Mang thông tin quy định cấu trúc enzim ARN pôlimeraza
+Kiểm soát và vận hành hoạt động của ôperon
+
+Trong cơ chế điều hòa hoạt động của operon Lac, sự kiện nào sau đây diễn ra cả khi môi trường có lactôzơ và khi môi trường không có lactôzơ?
+Gen điều hòa (lacI) tổng hợp prôtêin ức chế.
+Một số phân tử lactôzơ liên kết với prôtêin ức chế.
+Các gen cấu trúc Z, Y, A phiên mã tạo ra các phân tử mARN tương ứng.
+ARN polimeraza liên kết với vùng khởi động của operon Lac và tiến hành phiên mã.
+
+Trong cơ chế điều hoà hoạt động của Ôpêron Lac của vi khuẩn E.coli, giả sử gen Z phiên mã 20 lần. Theo lý thuyết, phát biểu nào sau đây đúng?
+Gen Y phiên mã 20 lần
+Môi trường sống không có lactôzơ
+Gen A phiên mã 10 lần
+Gen điều hoà nhân đôi 2 lần
+
+Ở sinh vật nhân sơ, vùng (hoặc gen) không thuộc thành phần của một Opêron nhưng có vai trò quyết định hoạt động của Opêron là gì?
+Gen điều hoà
+Gen cấu trúc
+Vùng vận hành
+Vùng mã hoá
+
+Trong cơ chế điều hòa hoạt động của opêron Lac ở E.coli, lactôzơ đóng vai trò của chất
+cảm ứng.
+xúc tác
+ức chế.
+trung gian.
+
+Những biến đổi trong cấu trúc của gene, liên quan đến 1 hay 1 số cặp nucleotide trong gene được gọi là
+đột biến gene.
+allele mới
+đột biến điểm.
+thể đột biến.
+/tn
+ds
+Mỗi nhận định sau đây là đúng hay sai về hình dưới đây? (thiếu hình)
+Đây là cấu trúc RNA.
+F
+Là DNA có hai mạch đơn ngược chiều nhau: 3’-5’ và 5’-3’.
+T
+Liên kết vị trí (1, 2) giúp các nucleotide liên kết nhau tạo thành mạch đơn của DNA.
+T
+Liên kết vị trí (3, 4) là liên kết hydrogen.
+T
+
+Khi nói về cấu trúc hóa học của DNA. Các nhận dưới đây là đúng hay sai?
+Ở hầu hết sinh vật, DNA là vật chất di truyền, mỗi phân tử DNA được cấu trúc gồm 1 mạch.
+F
+DNA cấu tạo theo nguyên tắc đa phân, đơn phân là các nucleotide.
+T
+Các nucleotide trên hai mạch đơn của DNA liên kết với nhau bằng liên kết cộng hóa trị theo nguyên tắc bổ sung.
+F
+Các nucleotide trên 2 mạch của DNA liên kết với nhau theo nguyên tắc bổ sung (A liên kết với G, T liên kết với C).
+F
+
+Khi nói về quá trình nhân đôi DNA, những phát biểu nào sau đây là đúng hay sai?
+Quá trình nhân đôi DNA diễn ra theo nguyên tắc bổ sung và bán bảo toàn.
+T
+Quá trình nhân đôi DNA sử dụng 4 loại nucleotide tự do là A, U, G, C.
+F
+Một DNA ban đầu sau một lần tái bản tạo ra 2 DNA con.
+T
+Quá trình nhân đôi DNA diễn ra trên cả 2 mạch khuôn ban đầu.
+T
+
+Khi nói về quá trình phiên mã ở tế bào nhân sơ, phát biểu sau đây đúng hay sai?
+Nguyên liệu tổng hợp mRNA là 4 loại nucleotide A, T, G, C.
+F
+Cả 2 mạch của gen đều được dùng làm khuôn để thực hiện phiên mã.
+F
+Quá trình phiên mã diễn ra theo nguyên tắc bổ sung và bán bảo toàn.
+F
+Enzyme xúc tác cho quá trình phiên mã là RNA polymerase.
+T
+
+Khi nói về opêron Lac ở vi khuẩn E. coli, phát biểu sau đây đúng hay sai?
+Gen điều hòa (R) nằm trong thành phần của opêron Lac.
+F
+Vùng vận hành (O) là nơi prôtêin ức chế có thể liên kết làm ngăn cản sự phiên mã.
+T
+Khi môi trường không có lactôzơ thì gen điều hòa (R) vẫn có thể phiên mã.
+T
+Khi gen cấu trúc A và gen cấu trúc Z đều phiên mã 10 lần thì gen cấu trúc Y cũng phiên mã 10 lần.
+T
+
+Mỗi nhận định sau là đúng hay sai khi nói về đột biến gene?
+Có thể có lợi, có hại hoặc trung tính.
+T
+Làm biến đổi cấu trúc của gene liên quan tới một cặp hoặc một số cặp nucleotide.
+T
+Làm nguyên liệu của quá trình chọn giống và tiến hoá.
+T
+Có thể làm cho sinh vật ngày càng đa dạng, phong phú.
+T
+/ds
